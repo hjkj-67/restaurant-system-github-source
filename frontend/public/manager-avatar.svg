@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="????">
+  <defs>
+    <linearGradient id="manager-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dbe8ff"/>
+      <stop offset="1" stop-color="#eef4ff"/>
+    </linearGradient>
+    <linearGradient id="manager-suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a7fc7"/>
+      <stop offset="1" stop-color="#2a5298"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="128" fill="url(#manager-bg)"/>
+  <circle cx="128" cy="118" r="78" fill="#f0c9a8"/>
+  <path d="M70 124c0-50 30-86 66-86 28 0 48 18 48 46 0 14-4 28-10 42-16-9-36-15-58-15-15 0-28 2-40 7Z" fill="#2a3448"/>
+  <circle cx="108" cy="120" r="5" fill="#1f2430"/>
+  <circle cx="150" cy="120" r="5" fill="#1f2430"/>
+  <path d="M118 146c7 6 19 6 27 0" fill="none" stroke="#7a4f3f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M78 208c8-28 24-44 50-44s42 16 50 44" fill="url(#manager-suit)"/>
+  <path d="M88 205c5-22 18-36 40-42l3 22 3-22c22 6 35 20 40 42Z" fill="#fff"/>
+  <path d="M104 166h48l-24 24Z" fill="#fff"/>
+  <path d="M112 166h32v18h-32Z" fill="#c62828"/>
+  <rect x="74" y="191" width="108" height="28" rx="8" fill="#1f2f52"/>
+  <rect x="118" y="198" width="20" height="14" rx="3" fill="#ffd321"/>
+</svg>

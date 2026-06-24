@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="?????">
+  <defs>
+    <linearGradient id="waiter-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe8d6"/>
+      <stop offset="1" stop-color="#fff4ea"/>
+    </linearGradient>
+    <linearGradient id="waiter-apron" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8873f"/>
+      <stop offset="1" stop-color="#c45f18"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="128" fill="url(#waiter-bg)"/>
+  <circle cx="128" cy="118" r="78" fill="#f6c7a6"/>
+  <path d="M68 126c0-52 28-88 66-88 30 0 52 20 52 50 0 16-5 31-12 46-17-10-38-16-62-16-16 0-30 2-44 8Z" fill="#3b2a22"/>
+  <circle cx="108" cy="120" r="5" fill="#2b211c"/>
+  <circle cx="150" cy="120" r="5" fill="#2b211c"/>
+  <path d="M118 146c7 6 19 6 27 0" fill="none" stroke="#8f463a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M78 208c8-28 24-44 50-44s42 16 50 44" fill="#2f3644"/>
+  <path d="M88 205c5-22 18-36 40-42l3 22 3-22c22 6 35 20 40 42Z" fill="#fff"/>
+  <path d="M72 188h112l-8 44H80Z" fill="url(#waiter-apron)"/>
+  <rect x="118" y="188" width="20" height="44" fill="#fff" opacity="0.85"/>
+  <circle cx="128" cy="210" r="6" fill="#fff"/>
+</svg>
